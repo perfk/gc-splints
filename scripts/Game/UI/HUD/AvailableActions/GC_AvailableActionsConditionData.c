@@ -8,7 +8,7 @@ modded class SCR_AvailableActionsConditionData
 		super.Clear();
 	}
 	
-	bool GetIsCharacterFractured()
+	override bool GetIsCharacterFractured()
 	{
 		return m_bIsCharacterFractured;
 	}
